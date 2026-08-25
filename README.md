@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="./assets/readme/banner.png" alt="claude-codex-pair-loop banner" width="100%" />
 </p>
@@ -365,6 +367,7 @@ Useful commands:
 ```bash
 bash scripts/local-ci.sh deterministic
 bash scripts/local-ci.sh live
+bash scripts/local-ci.sh live-background
 bash scripts/local-ci.sh all
 ```
 
